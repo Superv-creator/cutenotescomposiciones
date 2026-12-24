@@ -1,0 +1,1406 @@
+{
+ "v": 1,
+ "categorias": [
+  {
+   "id": "organizacion",
+   "nombre": {
+    "es": "Organización",
+    "en": "Organization",
+    "fr": "Organisation",
+    "de": "Organisation",
+    "pt": "Organização",
+    "hi": "योजना"
+   }
+  },
+  {
+   "id": "collage",
+   "nombre": {
+    "es": "Collage",
+    "en": "Collage",
+    "fr": "Collage",
+    "de": "Collage",
+    "pt": "Colagem",
+    "hi": "कोलाज"
+   }
+  },
+  {
+   "id": "invitaciones",
+   "nombre": {
+    "es": "Fiestas",
+    "en": "Parties",
+    "fr": "Fêtes",
+    "de": "Feste",
+    "pt": "Festas",
+    "hi": "पार्टियाँ"
+   }
+  },
+  {
+   "id": "instagram",
+   "nombre": {
+    "es": "Instagram (feed)",
+    "en": "Instagram (feed)",
+    "fr": "Instagram (feed)",
+    "de": "Instagram (feed)",
+    "pt": "Instagram (feed)",
+    "hi": "Instagram (फ़ीड)"
+   }
+  },
+  {
+   "id": "listas",
+   "nombre": {
+    "es": "Listas",
+    "en": "Lists",
+    "fr": "Listes",
+    "de": "Listen",
+    "pt": "Listas",
+    "hi": "सूचियाँ"
+   }
+  },
+  {
+   "id": "diario",
+   "nombre": {
+    "es": "Diario",
+    "en": "Journal",
+    "fr": "Journal",
+    "de": "Tagebuch",
+    "pt": "Diário",
+    "hi": "डायरी"
+   },
+   "portada": [
+    "querido-diario",
+    "app-diario-oliva",
+    "app-diario-mono"
+   ]
+  }
+ ],
+ "composiciones": [
+  {
+   "id": "lista-fiesta",
+   "cat": "listas",
+   "idioma": "es",
+   "nombre": "Lista para la fiesta",
+   "archivo": "c2/lista-fiesta.json",
+   "v": "n509c8c40"
+  },
+  {
+   "id": "mi-horario",
+   "cat": "organizacion",
+   "idioma": "es",
+   "nombre": "Mi horario",
+   "archivo": "c2/mi-horario.json",
+   "v": "n3fc2f7b6"
+  },
+  {
+   "id": "menu-semanal",
+   "cat": "organizacion",
+   "idioma": "es",
+   "nombre": "Menú semanal",
+   "archivo": "c2/menu-semanal.json",
+   "v": "nab3e6b25"
+  },
+  {
+   "id": "baraja-fotos",
+   "cat": "collage",
+   "idioma": "es",
+   "nombre": "Nuestra baraja",
+   "archivo": "c2/baraja-fotos.json",
+   "v": "n6b37885e"
+  },
+  {
+   "id": "mi-finde",
+   "cat": "collage",
+   "idioma": "es",
+   "nombre": "Mi finde",
+   "archivo": "c2/mi-finde.json",
+   "v": "na9d4cc43"
+  },
+  {
+   "id": "cumple-lucia",
+   "cat": "invitaciones",
+   "idioma": "es",
+   "nombre": "Cumpleaños",
+   "archivo": "c2/cumple-lucia.json",
+   "v": "n9c505db9"
+  },
+  {
+   "id": "baraja-feed",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Nuestra baraja",
+   "archivo": "c2/baraja-feed.json",
+   "v": "nbc4ed150"
+  },
+  {
+   "id": "finde-feed",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Mi finde",
+   "archivo": "c2/finde-feed.json",
+   "v": "n5854a724"
+  },
+  {
+   "id": "querido-diario",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Querido diario",
+   "archivo": "c2/querido-diario.json",
+   "v": "n9c2f0320"
+  },
+  {
+   "id": "app-feed-halloween-es",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Cartel de fiesta",
+   "archivo": "c2/app-feed-halloween-es.json",
+   "v": "n31d91cff"
+  },
+  {
+   "id": "app-feed-frase2-es",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Estoy a esto…",
+   "archivo": "c2/app-feed-frase2-es.json",
+   "v": "nd10cc955"
+  },
+  {
+   "id": "app-feed-sorteo2-es",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Sorteo colorido",
+   "archivo": "c2/app-feed-sorteo2-es.json",
+   "v": "n205d95b6"
+  },
+  {
+   "id": "app-feed-collage1-es",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Collage cuadrícula",
+   "archivo": "c2/app-feed-collage1-es.json",
+   "v": "n41107e07"
+  },
+  {
+   "id": "app-feed-collage2-es",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Collage polaroids",
+   "archivo": "c2/app-feed-collage2-es.json",
+   "v": "ne57f9e62"
+  },
+  {
+   "id": "app-diario-viaje-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Diario de viaje",
+   "archivo": "c2/app-diario-viaje-es.json",
+   "v": "n43a2cb34"
+  },
+  {
+   "id": "app-chat-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Chat",
+   "archivo": "c2/app-chat-es.json",
+   "v": "nfd8a87e0"
+  },
+  {
+   "id": "app-chat-vivo-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Chat en vivo",
+   "archivo": "c2/app-chat-vivo-es.json",
+   "v": "n73010700"
+  },
+  {
+   "id": "app-plan-viaje-es",
+   "cat": "organizacion",
+   "idioma": "es",
+   "nombre": "Planificar el viaje",
+   "archivo": "c2/app-plan-viaje-es.json",
+   "v": "n8c8570dd"
+  },
+  {
+   "id": "app-diario-mono-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Diario mono",
+   "archivo": "c2/app-diario-mono-es.json",
+   "v": "n01863fe8"
+  },
+  {
+   "id": "app-diario-oliva-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Diario oliva",
+   "archivo": "c2/app-diario-oliva-es.json",
+   "v": "n32c70f81"
+  },
+  {
+   "id": "app-receta-es",
+   "cat": "organizacion",
+   "idioma": "es",
+   "nombre": "Receta",
+   "archivo": "c2/app-receta-es.json",
+   "v": "n6a840803"
+  },
+  {
+   "id": "app-navidad-es",
+   "cat": "invitaciones",
+   "idioma": "es",
+   "nombre": "Felicitación de Navidad",
+   "archivo": "c2/app-navidad-es.json",
+   "v": "n14ac895b"
+  },
+  {
+   "id": "app-carta-amor-es",
+   "cat": "diario",
+   "idioma": "es",
+   "nombre": "Carta de amor",
+   "archivo": "c2/app-carta-amor-es.json",
+   "v": "n4c4eeb47"
+  },
+  {
+   "id": "app-compra-es",
+   "cat": "listas",
+   "idioma": "es",
+   "nombre": "Lista de la compra",
+   "archivo": "c2/app-compra-es.json",
+   "v": "nd025e3e4"
+  },
+  {
+   "id": "app-compra-lista-es",
+   "cat": "listas",
+   "idioma": "es",
+   "nombre": "Lista de la compra sencilla",
+   "archivo": "c2/app-compra-lista-es.json",
+   "v": "n7139b684"
+  },
+  {
+   "id": "app-feed-halloween-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "Party poster",
+   "archivo": "c2/app-feed-halloween-en.json",
+   "v": "n1d3bb289"
+  },
+  {
+   "id": "app-feed-halloween-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "पार्टी पोस्टर",
+   "archivo": "c2/app-feed-halloween-hi.json",
+   "v": "nbcf4bcb5"
+  },
+  {
+   "id": "app-feed-frase2-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "This close…",
+   "archivo": "c2/app-feed-frase2-en.json",
+   "v": "n2d5ba87e"
+  },
+  {
+   "id": "app-feed-frase2-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "बस ज़रा सा…",
+   "archivo": "c2/app-feed-frase2-hi.json",
+   "v": "nd3e06baa"
+  },
+  {
+   "id": "app-feed-sorteo2-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "Colorful giveaway",
+   "archivo": "c2/app-feed-sorteo2-en.json",
+   "v": "n7d85b90b"
+  },
+  {
+   "id": "app-feed-sorteo2-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "रंग-बिरंगा गिवअवे",
+   "archivo": "c2/app-feed-sorteo2-hi.json",
+   "v": "n5de3c4eb"
+  },
+  {
+   "id": "app-feed-collage1-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "Grid collage",
+   "archivo": "c2/app-feed-collage1-en.json",
+   "v": "n67a2c82c"
+  },
+  {
+   "id": "app-feed-collage1-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "ग्रिड कोलाज",
+   "archivo": "c2/app-feed-collage1-hi.json",
+   "v": "n64cadaf9"
+  },
+  {
+   "id": "app-feed-collage2-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "Polaroid collage",
+   "archivo": "c2/app-feed-collage2-en.json",
+   "v": "n442a6169"
+  },
+  {
+   "id": "app-feed-collage2-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "पोलरॉइड कोलाज",
+   "archivo": "c2/app-feed-collage2-hi.json",
+   "v": "n3aa33a40"
+  },
+  {
+   "id": "app-diario-viaje-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Travel journal",
+   "archivo": "c2/app-diario-viaje-en.json",
+   "v": "n8c5b9001"
+  },
+  {
+   "id": "app-diario-viaje-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "यात्रा डायरी",
+   "archivo": "c2/app-diario-viaje-hi.json",
+   "v": "n2008c57f"
+  },
+  {
+   "id": "app-chat-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Chat",
+   "archivo": "c2/app-chat-en.json",
+   "v": "n696b21c5"
+  },
+  {
+   "id": "app-chat-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "चैट",
+   "archivo": "c2/app-chat-hi.json",
+   "v": "n270f7bde"
+  },
+  {
+   "id": "app-chat-vivo-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Live chat",
+   "archivo": "c2/app-chat-vivo-en.json",
+   "v": "n240df76c"
+  },
+  {
+   "id": "app-chat-vivo-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "लाइव चैट",
+   "archivo": "c2/app-chat-vivo-hi.json",
+   "v": "n3637d76e"
+  },
+  {
+   "id": "app-plan-viaje-en",
+   "cat": "organizacion",
+   "idioma": "en",
+   "nombre": "Plan the trip",
+   "archivo": "c2/app-plan-viaje-en.json",
+   "v": "ndc8dc5d7"
+  },
+  {
+   "id": "app-plan-viaje-hi",
+   "cat": "organizacion",
+   "idioma": "hi",
+   "nombre": "यात्रा की योजना",
+   "archivo": "c2/app-plan-viaje-hi.json",
+   "v": "n6fa05669"
+  },
+  {
+   "id": "app-diario-mono-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Mono journal",
+   "archivo": "c2/app-diario-mono-en.json",
+   "v": "nb62e63ad"
+  },
+  {
+   "id": "app-diario-mono-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "सादी डायरी",
+   "archivo": "c2/app-diario-mono-hi.json",
+   "v": "n49262020"
+  },
+  {
+   "id": "app-diario-oliva-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Olive journal",
+   "archivo": "c2/app-diario-oliva-en.json",
+   "v": "n82fd7cf9"
+  },
+  {
+   "id": "app-diario-oliva-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "ऑलिव डायरी",
+   "archivo": "c2/app-diario-oliva-hi.json",
+   "v": "n858277f1"
+  },
+  {
+   "id": "app-receta-en",
+   "cat": "organizacion",
+   "idioma": "en",
+   "nombre": "Recipe",
+   "archivo": "c2/app-receta-en.json",
+   "v": "na10e4438"
+  },
+  {
+   "id": "app-receta-hi",
+   "cat": "organizacion",
+   "idioma": "hi",
+   "nombre": "रेसिपी",
+   "archivo": "c2/app-receta-hi.json",
+   "v": "n69df551a"
+  },
+  {
+   "id": "app-navidad-en",
+   "cat": "invitaciones",
+   "idioma": "en",
+   "nombre": "Christmas card",
+   "archivo": "c2/app-navidad-en.json",
+   "v": "n52e7a19a"
+  },
+  {
+   "id": "app-navidad-hi",
+   "cat": "invitaciones",
+   "idioma": "hi",
+   "nombre": "क्रिसमस कार्ड",
+   "archivo": "c2/app-navidad-hi.json",
+   "v": "n48311ea5"
+  },
+  {
+   "id": "app-carta-amor-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Love letter",
+   "archivo": "c2/app-carta-amor-en.json",
+   "v": "n766b2996"
+  },
+  {
+   "id": "app-carta-amor-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "प्रेम पत्र",
+   "archivo": "c2/app-carta-amor-hi.json",
+   "v": "nbf9bdc9d"
+  },
+  {
+   "id": "app-compra-en",
+   "cat": "listas",
+   "idioma": "en",
+   "nombre": "Shopping list",
+   "archivo": "c2/app-compra-en.json",
+   "v": "nff7161b5"
+  },
+  {
+   "id": "app-compra-hi",
+   "cat": "listas",
+   "idioma": "hi",
+   "nombre": "खरीदारी की सूची",
+   "archivo": "c2/app-compra-hi.json",
+   "v": "ne3c3e2ca"
+  },
+  {
+   "id": "app-compra-lista-en",
+   "cat": "listas",
+   "idioma": "en",
+   "nombre": "Simple shopping list",
+   "archivo": "c2/app-compra-lista-en.json",
+   "v": "n58dd4be4"
+  },
+  {
+   "id": "app-compra-lista-hi",
+   "cat": "listas",
+   "idioma": "hi",
+   "nombre": "सरल खरीदारी सूची",
+   "archivo": "c2/app-compra-lista-hi.json",
+   "v": "n6fcec9df"
+  },
+  {
+   "id": "app-feed-halloween-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Affiche de fête",
+   "archivo": "c2/app-feed-halloween-fr.json",
+   "v": "n0a53030c"
+  },
+  {
+   "id": "app-feed-frase2-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "À deux doigts…",
+   "archivo": "c2/app-feed-frase2-fr.json",
+   "v": "n2e55ce45"
+  },
+  {
+   "id": "app-feed-sorteo2-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Concours coloré",
+   "archivo": "c2/app-feed-sorteo2-fr.json",
+   "v": "n81565744"
+  },
+  {
+   "id": "app-feed-collage1-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Collage en grille",
+   "archivo": "c2/app-feed-collage1-fr.json",
+   "v": "n9b581ca0"
+  },
+  {
+   "id": "app-feed-collage2-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Collage polaroïds",
+   "archivo": "c2/app-feed-collage2-fr.json",
+   "v": "n591819b9"
+  },
+  {
+   "id": "app-diario-viaje-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Carnet de voyage",
+   "archivo": "c2/app-diario-viaje-fr.json",
+   "v": "n419bd249"
+  },
+  {
+   "id": "app-chat-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Chat",
+   "archivo": "c2/app-chat-fr.json",
+   "v": "n3bc3fb21"
+  },
+  {
+   "id": "app-chat-vivo-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Chat en direct",
+   "archivo": "c2/app-chat-vivo-fr.json",
+   "v": "na099103f"
+  },
+  {
+   "id": "app-plan-viaje-fr",
+   "cat": "organizacion",
+   "idioma": "fr",
+   "nombre": "Planifier le voyage",
+   "archivo": "c2/app-plan-viaje-fr.json",
+   "v": "n2db78dc2"
+  },
+  {
+   "id": "app-diario-mono-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Journal mono",
+   "archivo": "c2/app-diario-mono-fr.json",
+   "v": "n8c7d75f0"
+  },
+  {
+   "id": "app-diario-oliva-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Journal olive",
+   "archivo": "c2/app-diario-oliva-fr.json",
+   "v": "n39834e45"
+  },
+  {
+   "id": "app-receta-fr",
+   "cat": "organizacion",
+   "idioma": "fr",
+   "nombre": "Recette",
+   "archivo": "c2/app-receta-fr.json",
+   "v": "n9ab7814d"
+  },
+  {
+   "id": "app-navidad-fr",
+   "cat": "invitaciones",
+   "idioma": "fr",
+   "nombre": "Carte de Noël",
+   "archivo": "c2/app-navidad-fr.json",
+   "v": "n3a94669b"
+  },
+  {
+   "id": "app-carta-amor-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Lettre d'amour",
+   "archivo": "c2/app-carta-amor-fr.json",
+   "v": "nd9269a80"
+  },
+  {
+   "id": "app-compra-fr",
+   "cat": "listas",
+   "idioma": "fr",
+   "nombre": "Liste de courses",
+   "archivo": "c2/app-compra-fr.json",
+   "v": "n105c2eb7"
+  },
+  {
+   "id": "app-compra-lista-fr",
+   "cat": "listas",
+   "idioma": "fr",
+   "nombre": "Liste de courses simple",
+   "archivo": "c2/app-compra-lista-fr.json",
+   "v": "nb632ebac"
+  },
+  {
+   "id": "app-feed-halloween-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Party-Plakat",
+   "archivo": "c2/app-feed-halloween-de.json",
+   "v": "nd5523751"
+  },
+  {
+   "id": "app-feed-frase2-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Ich bin so kurz davor…",
+   "archivo": "c2/app-feed-frase2-de.json",
+   "v": "n4581b972"
+  },
+  {
+   "id": "app-feed-sorteo2-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Buntes Gewinnspiel",
+   "archivo": "c2/app-feed-sorteo2-de.json",
+   "v": "n0384c5a0"
+  },
+  {
+   "id": "app-feed-collage1-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Raster-Collage",
+   "archivo": "c2/app-feed-collage1-de.json",
+   "v": "nb82e3079"
+  },
+  {
+   "id": "app-feed-collage2-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Polaroid-Collage",
+   "archivo": "c2/app-feed-collage2-de.json",
+   "v": "nd1816167"
+  },
+  {
+   "id": "app-diario-viaje-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Reisetagebuch",
+   "archivo": "c2/app-diario-viaje-de.json",
+   "v": "n16fa267f"
+  },
+  {
+   "id": "app-chat-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Chat",
+   "archivo": "c2/app-chat-de.json",
+   "v": "nb5dbc92c"
+  },
+  {
+   "id": "app-chat-vivo-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Live-Chat",
+   "archivo": "c2/app-chat-vivo-de.json",
+   "v": "n45ba495e"
+  },
+  {
+   "id": "app-plan-viaje-de",
+   "cat": "organizacion",
+   "idioma": "de",
+   "nombre": "Reise planen",
+   "archivo": "c2/app-plan-viaje-de.json",
+   "v": "n72885f31"
+  },
+  {
+   "id": "app-diario-mono-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Mono-Tagebuch",
+   "archivo": "c2/app-diario-mono-de.json",
+   "v": "n38e9e64e"
+  },
+  {
+   "id": "app-diario-oliva-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Oliven-Tagebuch",
+   "archivo": "c2/app-diario-oliva-de.json",
+   "v": "n1d4514e9"
+  },
+  {
+   "id": "app-receta-de",
+   "cat": "organizacion",
+   "idioma": "de",
+   "nombre": "Rezept",
+   "archivo": "c2/app-receta-de.json",
+   "v": "n611be0a5"
+  },
+  {
+   "id": "app-navidad-de",
+   "cat": "invitaciones",
+   "idioma": "de",
+   "nombre": "Weihnachtskarte",
+   "archivo": "c2/app-navidad-de.json",
+   "v": "nd27e7f58"
+  },
+  {
+   "id": "app-carta-amor-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Liebesbrief",
+   "archivo": "c2/app-carta-amor-de.json",
+   "v": "na024ada9"
+  },
+  {
+   "id": "app-compra-de",
+   "cat": "listas",
+   "idioma": "de",
+   "nombre": "Einkaufsliste",
+   "archivo": "c2/app-compra-de.json",
+   "v": "na35f53ff"
+  },
+  {
+   "id": "app-compra-lista-de",
+   "cat": "listas",
+   "idioma": "de",
+   "nombre": "Einfache Einkaufsliste",
+   "archivo": "c2/app-compra-lista-de.json",
+   "v": "n634929c5"
+  },
+  {
+   "id": "app-feed-halloween-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Cartaz de festa",
+   "archivo": "c2/app-feed-halloween-pt.json",
+   "v": "n06805d9d"
+  },
+  {
+   "id": "app-feed-frase2-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Estou a isto…",
+   "archivo": "c2/app-feed-frase2-pt.json",
+   "v": "n43506a48"
+  },
+  {
+   "id": "app-feed-sorteo2-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Sorteio colorido",
+   "archivo": "c2/app-feed-sorteo2-pt.json",
+   "v": "nf6ceb57b"
+  },
+  {
+   "id": "app-feed-collage1-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Colagem em grade",
+   "archivo": "c2/app-feed-collage1-pt.json",
+   "v": "nc2404c56"
+  },
+  {
+   "id": "app-feed-collage2-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Colagem de polaroides",
+   "archivo": "c2/app-feed-collage2-pt.json",
+   "v": "ne57f9e62"
+  },
+  {
+   "id": "app-diario-viaje-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Diário de viagem",
+   "archivo": "c2/app-diario-viaje-pt.json",
+   "v": "n732b7163"
+  },
+  {
+   "id": "app-chat-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Chat",
+   "archivo": "c2/app-chat-pt.json",
+   "v": "ne076999d"
+  },
+  {
+   "id": "app-chat-vivo-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Chat ao vivo",
+   "archivo": "c2/app-chat-vivo-pt.json",
+   "v": "nc23aba34"
+  },
+  {
+   "id": "app-plan-viaje-pt",
+   "cat": "organizacion",
+   "idioma": "pt",
+   "nombre": "Planejar a viagem",
+   "archivo": "c2/app-plan-viaje-pt.json",
+   "v": "n36abe7fa"
+  },
+  {
+   "id": "app-diario-mono-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Diário mono",
+   "archivo": "c2/app-diario-mono-pt.json",
+   "v": "ndbe3b4b0"
+  },
+  {
+   "id": "app-diario-oliva-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Diário oliva",
+   "archivo": "c2/app-diario-oliva-pt.json",
+   "v": "n4e84fa64"
+  },
+  {
+   "id": "app-receta-pt",
+   "cat": "organizacion",
+   "idioma": "pt",
+   "nombre": "Receita",
+   "archivo": "c2/app-receta-pt.json",
+   "v": "ned027e8f"
+  },
+  {
+   "id": "app-navidad-pt",
+   "cat": "invitaciones",
+   "idioma": "pt",
+   "nombre": "Cartão de Natal",
+   "archivo": "c2/app-navidad-pt.json",
+   "v": "n667ecb7f"
+  },
+  {
+   "id": "app-carta-amor-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Carta de amor",
+   "archivo": "c2/app-carta-amor-pt.json",
+   "v": "n78893acb"
+  },
+  {
+   "id": "app-compra-pt",
+   "cat": "listas",
+   "idioma": "pt",
+   "nombre": "Lista de compras",
+   "archivo": "c2/app-compra-pt.json",
+   "v": "n6b09faac"
+  },
+  {
+   "id": "app-compra-lista-pt",
+   "cat": "listas",
+   "idioma": "pt",
+   "nombre": "Lista de compras simples",
+   "archivo": "c2/app-compra-lista-pt.json",
+   "v": "n9343f76c"
+  },
+  {
+   "id": "app-fiesta-halloween-es",
+   "cat": "invitaciones",
+   "idioma": "es",
+   "nombre": "Cartel de fiesta",
+   "archivo": "c2/app-fiesta-halloween-es.json",
+   "v": "n2e56d8cc"
+  },
+  {
+   "id": "app-fiesta-halloween-en",
+   "cat": "invitaciones",
+   "idioma": "en",
+   "nombre": "Party poster",
+   "archivo": "c2/app-fiesta-halloween-en.json",
+   "v": "ncdc22517"
+  },
+  {
+   "id": "app-fiesta-halloween-hi",
+   "cat": "invitaciones",
+   "idioma": "hi",
+   "nombre": "पार्टी पोस्टर",
+   "archivo": "c2/app-fiesta-halloween-hi.json",
+   "v": "n5343910b"
+  },
+  {
+   "id": "app-fiesta-halloween-fr",
+   "cat": "invitaciones",
+   "idioma": "fr",
+   "nombre": "Affiche de fête",
+   "archivo": "c2/app-fiesta-halloween-fr.json",
+   "v": "nb8af9c3a"
+  },
+  {
+   "id": "app-fiesta-halloween-de",
+   "cat": "invitaciones",
+   "idioma": "de",
+   "nombre": "Party-Plakat",
+   "archivo": "c2/app-fiesta-halloween-de.json",
+   "v": "n556fb1ac"
+  },
+  {
+   "id": "app-fiesta-halloween-pt",
+   "cat": "invitaciones",
+   "idioma": "pt",
+   "nombre": "Cartaz de festa",
+   "archivo": "c2/app-fiesta-halloween-pt.json",
+   "v": "nb5052bd6"
+  },
+  {
+   "id": "mi-video",
+   "cat": "instagram",
+   "idioma": "es",
+   "nombre": "Mi vídeo",
+   "archivo": "c2/mi-video.json",
+   "v": "na7641068"
+  },
+  {
+   "id": "mi-horario-en",
+   "cat": "organizacion",
+   "idioma": "en",
+   "nombre": "My timetable",
+   "archivo": "c2/mi-horario-en.json",
+   "v": "n52453bef"
+  },
+  {
+   "id": "mi-horario-hi",
+   "cat": "organizacion",
+   "idioma": "hi",
+   "nombre": "टाइम टेबल",
+   "archivo": "c2/mi-horario-hi.json",
+   "v": "na640ef79"
+  },
+  {
+   "id": "mi-horario-fr",
+   "cat": "organizacion",
+   "idioma": "fr",
+   "nombre": "Mon emploi du temps",
+   "archivo": "c2/mi-horario-fr.json",
+   "v": "n27007be4"
+  },
+  {
+   "id": "mi-horario-de",
+   "cat": "organizacion",
+   "idioma": "de",
+   "nombre": "Mein Stundenplan",
+   "archivo": "c2/mi-horario-de.json",
+   "v": "n0ae026e9"
+  },
+  {
+   "id": "mi-horario-pt",
+   "cat": "organizacion",
+   "idioma": "pt",
+   "nombre": "Meu horário",
+   "archivo": "c2/mi-horario-pt.json",
+   "v": "n83cfd2ca"
+  },
+  {
+   "id": "menu-semanal-en",
+   "cat": "organizacion",
+   "idioma": "en",
+   "nombre": "Weekly menu",
+   "archivo": "c2/menu-semanal-en.json",
+   "v": "n3dad535f"
+  },
+  {
+   "id": "menu-semanal-hi",
+   "cat": "organizacion",
+   "idioma": "hi",
+   "nombre": "साप्ताहिक मेन्यू",
+   "archivo": "c2/menu-semanal-hi.json",
+   "v": "nf8f3f1b5"
+  },
+  {
+   "id": "menu-semanal-fr",
+   "cat": "organizacion",
+   "idioma": "fr",
+   "nombre": "Menu de la semaine",
+   "archivo": "c2/menu-semanal-fr.json",
+   "v": "n7e2ac8f0"
+  },
+  {
+   "id": "menu-semanal-de",
+   "cat": "organizacion",
+   "idioma": "de",
+   "nombre": "Wochenmenü",
+   "archivo": "c2/menu-semanal-de.json",
+   "v": "n89f561a5"
+  },
+  {
+   "id": "menu-semanal-pt",
+   "cat": "organizacion",
+   "idioma": "pt",
+   "nombre": "Cardápio semanal",
+   "archivo": "c2/menu-semanal-pt.json",
+   "v": "nb3493ee3"
+  },
+  {
+   "id": "baraja-fotos-en",
+   "cat": "collage",
+   "idioma": "en",
+   "nombre": "Our deck of cards",
+   "archivo": "c2/baraja-fotos-en.json",
+   "v": "n3bf9ae1f"
+  },
+  {
+   "id": "baraja-fotos-hi",
+   "cat": "collage",
+   "idioma": "hi",
+   "nombre": "हमारे पत्तों की गड्डी",
+   "archivo": "c2/baraja-fotos-hi.json",
+   "v": "nc16a29cf"
+  },
+  {
+   "id": "baraja-fotos-fr",
+   "cat": "collage",
+   "idioma": "fr",
+   "nombre": "Notre jeu de cartes",
+   "archivo": "c2/baraja-fotos-fr.json",
+   "v": "n9c558d51"
+  },
+  {
+   "id": "baraja-fotos-de",
+   "cat": "collage",
+   "idioma": "de",
+   "nombre": "Unser Kartenspiel",
+   "archivo": "c2/baraja-fotos-de.json",
+   "v": "n0edfa6b4"
+  },
+  {
+   "id": "baraja-fotos-pt",
+   "cat": "collage",
+   "idioma": "pt",
+   "nombre": "Nosso baralho",
+   "archivo": "c2/baraja-fotos-pt.json",
+   "v": "na62fdfd7"
+  },
+  {
+   "id": "mi-finde-en",
+   "cat": "collage",
+   "idioma": "en",
+   "nombre": "My weekend",
+   "archivo": "c2/mi-finde-en.json",
+   "v": "n4b2b7bf4"
+  },
+  {
+   "id": "mi-finde-hi",
+   "cat": "collage",
+   "idioma": "hi",
+   "nombre": "मेरा वीकेंड",
+   "archivo": "c2/mi-finde-hi.json",
+   "v": "n9afdb009"
+  },
+  {
+   "id": "mi-finde-fr",
+   "cat": "collage",
+   "idioma": "fr",
+   "nombre": "Mon week-end",
+   "archivo": "c2/mi-finde-fr.json",
+   "v": "n2d791978"
+  },
+  {
+   "id": "mi-finde-de",
+   "cat": "collage",
+   "idioma": "de",
+   "nombre": "Mein Wochenende",
+   "archivo": "c2/mi-finde-de.json",
+   "v": "n302c2f43"
+  },
+  {
+   "id": "mi-finde-pt",
+   "cat": "collage",
+   "idioma": "pt",
+   "nombre": "Meu fim de semana",
+   "archivo": "c2/mi-finde-pt.json",
+   "v": "n7fd04464"
+  },
+  {
+   "id": "cumple-lucia-en",
+   "cat": "invitaciones",
+   "idioma": "en",
+   "nombre": "Birthday",
+   "archivo": "c2/cumple-lucia-en.json",
+   "v": "nb499665d"
+  },
+  {
+   "id": "cumple-lucia-hi",
+   "cat": "invitaciones",
+   "idioma": "hi",
+   "nombre": "जन्मदिन",
+   "archivo": "c2/cumple-lucia-hi.json",
+   "v": "nc18013e2"
+  },
+  {
+   "id": "cumple-lucia-fr",
+   "cat": "invitaciones",
+   "idioma": "fr",
+   "nombre": "Anniversaire",
+   "archivo": "c2/cumple-lucia-fr.json",
+   "v": "n2a12f165"
+  },
+  {
+   "id": "cumple-lucia-de",
+   "cat": "invitaciones",
+   "idioma": "de",
+   "nombre": "Geburtstag",
+   "archivo": "c2/cumple-lucia-de.json",
+   "v": "n9f23254c"
+  },
+  {
+   "id": "cumple-lucia-pt",
+   "cat": "invitaciones",
+   "idioma": "pt",
+   "nombre": "Aniversário",
+   "archivo": "c2/cumple-lucia-pt.json",
+   "v": "n0858dd89"
+  },
+  {
+   "id": "lista-fiesta-en",
+   "cat": "listas",
+   "idioma": "en",
+   "nombre": "Party checklist",
+   "archivo": "c2/lista-fiesta-en.json",
+   "v": "n28733854"
+  },
+  {
+   "id": "lista-fiesta-hi",
+   "cat": "listas",
+   "idioma": "hi",
+   "nombre": "पार्टी की तैयारी सूची",
+   "archivo": "c2/lista-fiesta-hi.json",
+   "v": "n44f8ec19"
+  },
+  {
+   "id": "lista-fiesta-fr",
+   "cat": "listas",
+   "idioma": "fr",
+   "nombre": "Liste pour la fête",
+   "archivo": "c2/lista-fiesta-fr.json",
+   "v": "n9755a06b"
+  },
+  {
+   "id": "lista-fiesta-de",
+   "cat": "listas",
+   "idioma": "de",
+   "nombre": "Party-Checkliste",
+   "archivo": "c2/lista-fiesta-de.json",
+   "v": "n75b6f312"
+  },
+  {
+   "id": "lista-fiesta-pt",
+   "cat": "listas",
+   "idioma": "pt",
+   "nombre": "Lista para a festa",
+   "archivo": "c2/lista-fiesta-pt.json",
+   "v": "nfbfcb0dd"
+  },
+  {
+   "id": "querido-diario-en",
+   "cat": "diario",
+   "idioma": "en",
+   "nombre": "Dear diary",
+   "archivo": "c2/querido-diario-en.json",
+   "v": "n8cc0f1a5"
+  },
+  {
+   "id": "querido-diario-hi",
+   "cat": "diario",
+   "idioma": "hi",
+   "nombre": "प्रिय डायरी",
+   "archivo": "c2/querido-diario-hi.json",
+   "v": "ne5b05a5d"
+  },
+  {
+   "id": "querido-diario-fr",
+   "cat": "diario",
+   "idioma": "fr",
+   "nombre": "Cher journal",
+   "archivo": "c2/querido-diario-fr.json",
+   "v": "n3c4c4dec"
+  },
+  {
+   "id": "querido-diario-de",
+   "cat": "diario",
+   "idioma": "de",
+   "nombre": "Liebes Tagebuch",
+   "archivo": "c2/querido-diario-de.json",
+   "v": "nb5d34a4a"
+  },
+  {
+   "id": "querido-diario-pt",
+   "cat": "diario",
+   "idioma": "pt",
+   "nombre": "Querido diário",
+   "archivo": "c2/querido-diario-pt.json",
+   "v": "n740f0527"
+  },
+  {
+   "id": "mi-video-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "My video",
+   "archivo": "c2/mi-video-en.json",
+   "v": "ndc916626"
+  },
+  {
+   "id": "mi-video-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "मेरा वीडियो",
+   "archivo": "c2/mi-video-hi.json",
+   "v": "nc563baee"
+  },
+  {
+   "id": "mi-video-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Ma vidéo",
+   "archivo": "c2/mi-video-fr.json",
+   "v": "nf81612a8"
+  },
+  {
+   "id": "mi-video-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Mein Video",
+   "archivo": "c2/mi-video-de.json",
+   "v": "n80d36301"
+  },
+  {
+   "id": "mi-video-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Meu vídeo",
+   "archivo": "c2/mi-video-pt.json",
+   "v": "n0bf859f7"
+  },
+  {
+   "id": "baraja-feed-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "Our deck of cards",
+   "archivo": "c2/baraja-feed-en.json",
+   "v": "ne3c587fa"
+  },
+  {
+   "id": "baraja-feed-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "हमारे पत्तों की गड्डी",
+   "archivo": "c2/baraja-feed-hi.json",
+   "v": "n81ca6671"
+  },
+  {
+   "id": "baraja-feed-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Notre jeu de cartes",
+   "archivo": "c2/baraja-feed-fr.json",
+   "v": "n8e163499"
+  },
+  {
+   "id": "baraja-feed-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Unser Kartenspiel",
+   "archivo": "c2/baraja-feed-de.json",
+   "v": "n1c3507a0"
+  },
+  {
+   "id": "baraja-feed-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Nosso baralho",
+   "archivo": "c2/baraja-feed-pt.json",
+   "v": "n09d7a9a6"
+  },
+  {
+   "id": "finde-feed-en",
+   "cat": "instagram",
+   "idioma": "en",
+   "nombre": "My weekend",
+   "archivo": "c2/finde-feed-en.json",
+   "v": "nb362a224"
+  },
+  {
+   "id": "finde-feed-hi",
+   "cat": "instagram",
+   "idioma": "hi",
+   "nombre": "मेरा वीकेंड",
+   "archivo": "c2/finde-feed-hi.json",
+   "v": "n33542902"
+  },
+  {
+   "id": "finde-feed-fr",
+   "cat": "instagram",
+   "idioma": "fr",
+   "nombre": "Mon week-end",
+   "archivo": "c2/finde-feed-fr.json",
+   "v": "n02787c77"
+  },
+  {
+   "id": "finde-feed-de",
+   "cat": "instagram",
+   "idioma": "de",
+   "nombre": "Mein Wochenende",
+   "archivo": "c2/finde-feed-de.json",
+   "v": "n149c9e7e"
+  },
+  {
+   "id": "finde-feed-pt",
+   "cat": "instagram",
+   "idioma": "pt",
+   "nombre": "Meu fim de semana",
+   "archivo": "c2/finde-feed-pt.json",
+   "v": "n43238979"
+  },
+  {
+   "id": "checklist-arcoiris-iuir",
+   "cat": "organizacion",
+   "idioma": "es",
+   "nombre": "Checklist Arcoíris",
+   "archivo": "c2/checklist-arcoiris-iuir.json",
+   "v": "ne41d983f"
+  },
+  {
+   "id": "checklist-arcoiris-iuir-hi",
+   "cat": "organizacion",
+   "idioma": "hi",
+   "nombre": "रेनबो चेकलिस्ट",
+   "archivo": "c2/checklist-arcoiris-iuir-hi.json",
+   "v": "ncf87e76a"
+  },
+  {
+   "id": "checklist-arcoiris-iuir-listas",
+   "cat": "listas",
+   "idioma": "es",
+   "nombre": "Checklist Arcoíris",
+   "archivo": "c2/checklist-arcoiris-iuir-listas.json",
+   "v": "ne41d983f"
+  },
+  {
+   "id": "checklist-arcoiris-iuir-listas-hi",
+   "cat": "listas",
+   "idioma": "hi",
+   "nombre": "रेनबो चेकलिस्ट",
+   "archivo": "c2/checklist-arcoiris-iuir-listas-hi.json",
+   "v": "ncf87e76a"
+  }
+ ]
+}
