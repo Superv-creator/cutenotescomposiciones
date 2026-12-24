@@ -240,7 +240,7 @@
    "idioma": "es",
    "nombre": "Receta",
    "archivo": "c2/app-receta-es.json",
-   "v": "n6a840803"
+   "v": "n146f2478"
   },
   {
    "id": "app-navidad-es",
@@ -456,7 +456,7 @@
    "idioma": "en",
    "nombre": "Recipe",
    "archivo": "c2/app-receta-en.json",
-   "v": "na10e4438"
+   "v": "nd183d1c6"
   },
   {
    "id": "app-receta-hi",
@@ -464,7 +464,7 @@
    "idioma": "hi",
    "nombre": "रेसिपी",
    "archivo": "c2/app-receta-hi.json",
-   "v": "n69df551a"
+   "v": "n63ebfa05"
   },
   {
    "id": "app-navidad-en",
@@ -624,7 +624,7 @@
    "idioma": "fr",
    "nombre": "Recette",
    "archivo": "c2/app-receta-fr.json",
-   "v": "n9ab7814d"
+   "v": "n7a6f89b3"
   },
   {
    "id": "app-navidad-fr",
@@ -752,7 +752,7 @@
    "idioma": "de",
    "nombre": "Rezept",
    "archivo": "c2/app-receta-de.json",
-   "v": "n611be0a5"
+   "v": "n3f88b3a8"
   },
   {
    "id": "app-navidad-de",
@@ -880,7 +880,7 @@
    "idioma": "pt",
    "nombre": "Receita",
    "archivo": "c2/app-receta-pt.json",
-   "v": "ned027e8f"
+   "v": "n0ca5e29c"
   },
   {
    "id": "app-navidad-pt",
